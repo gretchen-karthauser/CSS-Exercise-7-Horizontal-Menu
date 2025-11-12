@@ -1,0 +1,64 @@
+/* GLOBAL STYLES */
+
+body {
+	background-color: azure;
+}
+
+code {
+	font-size: 1.1em;
+	font-weight: bold;
+}
+
+/* WRAPPER */
+
+.wrapper {
+	width: 948px;
+	margin: 0 auto;
+	background-color: aliceblue;
+	border: 3px solid lightsteelblue;
+}
+
+/* HEADER */
+
+.header {
+	padding-top: 20px;
+	background-color: powderblue;
+}
+
+.heading {
+	padding-left: 10px;
+	margin: 0;
+}
+
+.intro {
+	padding-left: 10px;
+}
+
+.link-list {
+    display: flex;
+    list-style-type: none;
+    padding: 5px 0px;
+    margin: 0px;
+    justify-content: space-between;
+}
+
+.list-item {
+    text-decoration: none;
+    padding: 5.5px 68px;
+    background-color: rgb(125, 150, 235);
+    color: rgb(20, 20, 165);
+}
+
+.list-item:hover {
+    background-color: rgb(175, 190, 230);
+}
+
+.current-page {
+    background-color: azure;
+}
+
+/* MAIN */
+
+.main-content {
+	padding: 10px;
+}
